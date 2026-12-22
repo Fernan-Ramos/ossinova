@@ -27,7 +27,7 @@ export const site = {
     paragraphs: [
       'Ossinova Surgical Group es una empresa fundada en Elche (Alicante) por Jesús Agulló y Raquel Fernández, veterinarios clínicos en activo, dedicados a la medicina interna, cirugía, traumatología y neurocirugía de pequeños animales en un hospital veterinario.',
       'Ossinova nace directamente del quirófano, de la experiencia diaria, con el objetivo de desarrollar y ofrecer soluciones que respondan a las necesidades prácticas del cirujano veterinario. Cada producto que ofrecemos está pensado desde la perspectiva clínica, priorizando la funcionalidad, la fiabilidad y la facilidad de uso en el trabajo diario.',
-      'Ofrecemos una gama completa de implantes y tornillos fabricados en titanio Ti-6Al-4V ELI (grado 23), desarrollados para proporcionar resistencia, ligereza y biocompatibilidad. Nuestro catálogo incluye todo tipo de instrumental quirúrgico y motores autoclavables tanto para traumatología como para neurocirugía.',
+      'Ofrecemos una gama completa de implantes y tornillos fabricados en titanio Ti-6Al-4V, desarrollados para proporcionar resistencia, ligereza y biocompatibilidad. Nuestro catálogo incluye todo tipo de instrumental quirúrgico y motores autoclavables tanto para traumatología como para neurocirugía.',
     ],
     goal: {
       title: 'Nuestro objetivo',
@@ -38,7 +38,7 @@ export const site = {
   // Trust bar shown right after the hero.
   trust: [
     {
-      title: 'Titanio Ti-6Al-4V ELI',
+      title: 'Titanio Ti-6Al-4V',
       text: 'Implantes y tornillos en titanio grado 23: resistencia, ligereza y biocompatibilidad.',
     },
     {
@@ -93,7 +93,7 @@ export const site = {
       },
       {
         q: '¿De qué material están fabricados los implantes y tornillos?',
-        a: 'Nuestros implantes y tornillos se fabrican en titanio Ti-6Al-4V ELI (grado 23), que aporta resistencia, ligereza y biocompatibilidad. El instrumental y los motores son autoclavables.',
+        a: 'Nuestros implantes y tornillos se fabrican en titanio Ti-6Al-4V, que aporta resistencia, ligereza y biocompatibilidad. El instrumental y los motores son autoclavables.',
       },
       {
         q: '¿A qué tipo de clientes os dirigís?',
