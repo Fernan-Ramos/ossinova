@@ -81,11 +81,11 @@ export const site = {
     items: [
       {
         q: '¿Cómo funciona el renting de material quirúrgico?',
-        a: 'Ponemos a tu disposición el material (implantes, tornillos, instrumental o motores) mediante una cuota, en modalidad de larga o corta duración. Nos encargamos del suministro para que puedas operar sin inmovilizar una gran inversión.',
+        a: 'Ponemos a tu disposición el material (implantes, tornillos, instrumental), en modalidad de larga o corta duración. Nos encargamos del suministro para que puedas operar sin inmovilizar una gran inversión.',
       },
       {
         q: '¿Qué diferencia hay entre renting de larga y de corta duración?',
-        a: 'El renting de larga duración es para actividad quirúrgica continuada, con una cuota periódica. El de corta duración cubre una cirugía o un periodo puntual, ideal para cirujanos ambulantes o intervenciones concretas.',
+        a: 'El renting de larga duración es para actividad quirúrgica continuada. El de corta duración cubre una cirugía o un periodo puntual, ideal para cirujanos ambulantes o intervenciones concretas.',
       },
       {
         q: '¿Puedo comprar el material en lugar de alquilarlo?',
